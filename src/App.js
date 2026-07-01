@@ -1,14 +1,11 @@
 import React from 'react';
-import logo from './logo.svg';
-import { Reddit } from './reddit/reddit';
 import './App.css';
+import { MainPage } from './pages/MainPage';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <Reddit />
-      </header>
+      <MainPage />
     </div>
   );
 }
